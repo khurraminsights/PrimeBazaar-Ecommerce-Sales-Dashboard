@@ -1,4 +1,14 @@
- # PrimeBazaar-Ecommerce-Sales-Dashboard
+# PrimeBazaar · Q4 e-commerce sales
+
+The Power BI file uses the store name **Anmol**. This review compares sales, units and profit by state and product group. Start with high-revenue categories and check whether their profit ranks as highly.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Anmol Ecommerce Sales Dashboard.pbix](./Anmol%20Ecommerce%20Sales%20Dashboard.pbix)
+
+Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
 
 ![primebazaar](https://github.com/user-attachments/assets/8971bcb1-c5f6-4407-8964-f2965b46d7b6)
 
